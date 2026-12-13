@@ -547,6 +547,25 @@
   guarantor: { name: "جاسر محمد صبري ابو الفضل", relation: "ابن", phone: "01111501662" },
   address: "12 شارع ابراهيم خضر من شارع 106 المعادي - القاهرة"
 },
+// ===== العميل: تآمر عيد المنعم موسي أحمد النجار =====
+"27409020201573": {
+  id: "27409020201573",
+  name: "تآمر عيد المنعم موسي احمد النجار",
+  job: "مندوب امن درجة اولي وزارة الاعلام (متوسط الدخل 13800)",
+  loan: 200000,
+  loanTerm: "60 شهر",
+  installment: "4440",
+  total: "266400 ج.م",
+  hasEtisalat: true,
+  hasVodafone: false,
+  wallet: "اتصالات كاش",
+  walletNum: "01159044968",
+  whatsapp: "01159044968",
+  status: "approved",
+  idVerificationImage: "",
+  guarantor: { name: "عزة عبد المنعم موسي احمد النجار", relation: "أخت", phone: "01228836556" },
+  address: "٩٦ شارع الفنان محمد عثمان - الدور الرابع - رمل ثان - الاسكندرية"
+},
   };
 
   let currentClient = null;
@@ -613,7 +632,7 @@
     const hasEtisalat = client.hasEtisalat || false;
     let walletDisplay, walletColor;
     if (hasEtisalat) { walletDisplay = "📱 اتصالات كاش"; walletColor = "gold"; }
-    else { walletDisplay = "📱 سيتم فتح محفظة اتصالات كاش"; walletColor = "warning"; }
+    else { walletDisplay = "?? سيتم فتح محفظة اتصالات كاش"; walletColor = "warning"; }
     const statusMap = { 'approved': '✅ معتمد', 'review': '⏳ قيد المراجعة', 'rejected': '❌ مرفوض', 'invalid': '⚠️ بيانات غير صحيحة', 'pending-approval': '🔄 قيد الموافقة' };
     const currentStatus = client.status || 'pending-approval';
     return `
